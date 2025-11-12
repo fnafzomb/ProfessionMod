@@ -1,0 +1,42 @@
+{
+  "itemGroup.profeshen": "Example Mod Tab",
+  "block.profeshen.example_block": "Example Block",
+  "item.profeshen.example_item": "Example Item",
+  "block.profeshen.profession_block": "Profession Block",
+  "block.profeshen.shop_decor_stone_block": "Buyer",
+  "item.profeshen.copper_coins": "Copper Coins",
+
+  "gui.profeshen.profession_block.title": "Profession Block",
+  "gui.profeshen.button.take_profession": "Take Profession",
+  "gui.profeshen.button.exit": "Exit",
+
+  "gui.profeshen.title.farmer": "FARMER",
+  "gui.profeshen.title.buffs": "BUFFS",
+  "gui.profeshen.title.without_profession": "WITHOUT PROFESSION",
+  "gui.profeshen.title.specialization": "SPECIALIZATION",
+  "gui.profeshen.title.cool_farmer": "COOL FARMER",
+  "gui.profeshen.title.shepherd": "SHEPHERD",
+
+  "gui.profeshen.buff.growth_speed": "Growth Speed +%d%%",
+  "gui.profeshen.buff.double_harvest": "Double Harvest Chance +%d%%",
+  "gui.profeshen.buff.unique_items": "Unique Items",
+  "gui.profeshen.buff.crazy_growth": "Crazy Growth +%d%%",
+  "gui.profeshen.buff.sheep_shearing": "Sheep Shearing",
+  "gui.profeshen.buff.farmer_set": "Farmer Set",
+  "gui.profeshen.buff.shepherd_set": "Shepherd Set",
+  "gui.profeshen.buff.unique_hoe": "Unique Hoe",
+  "gui.profeshen.buff.special_jewelry": "Special Jewelry",
+
+  "gui.profeshen.debuff.cannot_plant": "Cannot Plant Crops",
+  "gui.profeshen.debuff.low_harvest_chance": "Harvest Success Chance %d%%",
+  "gui.profeshen.debuff.hoe_durability": "Hoe Loses More Durability When Tilling",
+  "gui.profeshen.debuff.no_farmer_jewelry": "Cannot Wear Farmer Jewelry",
+
+  "gui.profeshen.sell": "Price: ",
+  "gui.profeshen.money": " money",
+  "gui.profeshen.sell_ok": "§7Click to sell",
+
+  "message.profeshen.sell": "§cNot enough items! Needed: §f64 §cpieces",
+  "message.profeshen.sell_block": "§aSuccessfully sold §f64 §apieces for ",
+  "message.profeshen.money": " §amoney "
+}
